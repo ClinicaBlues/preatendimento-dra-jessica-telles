@@ -6,10 +6,12 @@
    ========================================================================== */
 window.PRE_CONFIG = {
 
+  // Robô (Apps Script "Pré-consulta Dra. Jéssica Telles", conta contato.mediblues@gmail.com)
+  // que recebe a ficha e manda o resumo para jessctelles@hotmail.com.
   // URL do robô (Google Apps Script) que recebe a ficha e manda o resumo por
   // e-mail para a Dra. Jéssica. Passo a passo no LEIA-ME.md.
   // Enquanto estiver vazio, a página funciona em MODO DE TESTE (não envia nada).
-  endpointUrl: "",
+  endpointUrl: "https://script.google.com/macros/s/AKfycbxmVljI57UI3yTqpy0-xmercM26yNKXHe464Qttbo7ZtRO3Sqk4T15eaQ7jO262BgPe/exec",
 
   // Senha simples entre o site e o robô. Precisa ser IGUAL à WRITE_KEY do Code.gs.
   writeKey: "jessica-pre-2026",
